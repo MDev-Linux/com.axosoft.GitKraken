@@ -114,6 +114,10 @@
                     }
                 },
                 {
+                    "type": "patch",
+                    "path": "krb5-autoconf-2.73.patch"
+                },
+                {
                     "type": "shell",
                     "dest": "src",
                     "commands": [
